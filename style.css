@@ -1,0 +1,1414 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #080808;
+    color: #ffffff;
+    font-family: Arial, sans-serif;
+}header {
+    width: 100%;
+    height: 90px;
+    padding: 0 8%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border-bottom: 1px solid #222;
+}
+
+header h2 {
+    font-size: 32px;
+    font-weight: 900;
+    letter-spacing: -2px;
+}
+
+header h2 span {
+    color: #ff2020;
+    font-size: 12px;
+    vertical-align: top;
+}
+
+nav {
+    display: flex;
+    gap: 35px;
+}
+
+nav a {
+    color: #aaa;
+    text-decoration: none;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #ff2020;
+}
+
+.header-btn {
+    color: white;
+    background: #e71919;
+    padding: 14px 22px;
+    text-decoration: none;
+    font-size: 12px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.header-btn:hover {
+    background: white;
+    color: black;
+}.hero {
+    min-height: 85vh;
+    padding: 120px 12% 80px;
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    background:
+        radial-gradient(ellipse at 80% 50%, #350909 0%, transparent 45%),
+        #080808;
+}
+
+.tag {
+    color: #ff2929;
+    font-size: 12px;
+    letter-spacing: 4px;
+    margin-bottom: 30px;
+}
+
+.hero h1 {
+    font-size: clamp(65px, 10vw, 130px);
+    line-height: 0.9;
+    font-weight: 900;
+    letter-spacing: -7px;
+}
+
+.hero h1 span {
+    color: #f02020;
+}
+
+.description {
+    color: #999;
+    max-width: 440px;
+    line-height: 1.8;
+    margin-top: 30px;
+    font-size: 15px;
+}
+
+.hero-btn {
+    width: fit-content;
+    margin-top: 35px;
+    padding: 17px 25px;
+    background: #ed2020;
+    color: white;
+    text-decoration: none;
+    font-size: 12px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.hero-btn:hover {
+    background: white;
+    color: black;
+    transform: translateY(-4px);
+}
+
+.hero-number {
+    position: absolute;
+    right: 8%;
+    bottom: 35px;
+    color: #555;
+    font-size: 10px;
+    letter-spacing: 3px;
+}.services {
+    padding: 120px 12%;
+    background: #0d0d0d;
+}
+
+.services h2 {
+    font-size: clamp(45px, 7vw, 85px);
+    line-height: 0.95;
+    letter-spacing: -4px;
+    margin: 25px 0 65px;
+}
+
+.services h2 span {
+    color: #ed2020;
+}
+
+.service-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.service-card {
+    padding: 35px 25px;
+    border: 1px solid #292929;
+    background: #111;
+    transition: 0.3s;
+}
+
+.service-card:hover {
+    border-color: #ed2020;
+    transform: translateY(-8px);
+}
+
+.service-card span {
+    color: #ed2020;
+    font-size: 13px;
+}
+
+.service-card h3 {
+    font-size: 17px;
+    margin: 35px 0 15px;
+}
+
+.service-card p {
+    color: #888;
+    font-size: 14px;
+    line-height: 1.7;
+}@media (max-width: 768px) {
+
+    header {
+        padding: 0 5%;
+        height: 75px;
+    }
+
+    nav {
+        display: none;
+    }
+
+    .header-btn {
+        padding: 12px;
+        font-size: 10px;
+    }
+
+    .hero {
+        padding: 100px 7%;
+        min-height: 80vh;
+    }
+
+    .hero h1 {
+        letter-spacing: -4px;
+    }
+
+    .services {
+        padding: 90px 7%;
+    }
+
+    .service-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .hero-number {
+        right: 7%;
+        font-size: 8px;
+    }
+}.contact {
+    padding: 130px 12%;
+    text-align: center;
+    background:
+        radial-gradient(ellipse at center, #350909 0%, transparent 65%),
+        #080808;
+}
+
+.contact h2 {
+    font-size: clamp(45px, 8vw, 100px);
+    line-height: 0.95;
+    letter-spacing: -5px;
+    margin: 30px 0;
+}
+
+.contact h2 span {
+    color: #ed2020;
+}
+
+.contact p:not(.tag) {
+    color: #999;
+    margin-bottom: 35px;
+}
+
+.contact a {
+    display: inline-block;
+    padding: 18px 30px;
+    background: #ed2020;
+    color: white;
+    text-decoration: none;
+    font-size: 12px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.contact a:hover {
+    background: white;
+    color: black;
+    transform: translateY(-4px);
+}footer {
+    padding: 55px 12% 25px;
+    background: #050505;
+    border-top: 1px solid #222;
+}
+
+footer h2 {
+    font-size: 35px;
+    letter-spacing: -2px;
+}
+
+footer h2 span {
+    color: #ed2020;
+    font-size: 13px;
+    vertical-align: top;
+}
+
+footer p {
+    color: #777;
+    font-size: 10px;
+    letter-spacing: 3px;
+    margin-top: 12px;
+}
+
+.footer-bottom {
+    display: flex;
+    justify-content: space-between;
+    gap: 15px;
+    margin-top: 50px;
+    padding-top: 20px;
+    border-top: 1px solid #222;
+    color: #666;
+    font-size: 10px;
+    letter-spacing: 1px;
+}
+
+    @media (max-width: 600px) {
+    .footer-bottom {
+        flex-direction: column;
+    }
+}  
+.brand {
+    display: flex;
+    align-items: center;
+    position: relative;
+}
+
+.brand img {
+    width: 190px;
+    height: 85px;
+    object-fit: contain;
+    display: block;
+    background: transparent;
+    animation: logoEntrance 1.2s cubic-bezier(.16,1,.3,1) both;
+    transition: transform .4s ease, filter .4s ease;
+}
+
+.brand:hover img {
+    transform: scale(1.07);
+    filter: drop-shadow(0 0 12px #ff303866);
+}
+
+@keyframes logoEntrance {
+    from {
+        opacity: 0;
+        transform: translateY(15px) scale(.85);
+        filter: blur(8px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+        filter: blur(0);
+    }
+}
+
+@media (max-width: 768px) {
+    .brand img {
+        width: 135px;
+        height: 65px;
+    }
+}/* ANIMAÇÕES DE ENTRADA */
+
+.hidden {
+    opacity: 0;
+    transform: translateY(60px);
+    filter: blur(8px);
+    transition: opacity 0.9s ease,
+                transform 0.9s ease,
+                filter 0.9s ease;
+}
+
+.show {
+    opacity: 1;
+    transform: translateY(0);
+    filter: blur(0);
+}
+
+/* ANIMAÇÃO DOS CARTÕES */
+
+.service-card {
+    transition: transform 0.4s ease,
+                border-color 0.4s ease,
+                box-shadow 0.4s ease;
+}
+
+.service-card:hover {
+    transform: translateY(-12px) scale(1.02);
+    border-color: #ff2020;
+    box-shadow: 0 15px 40px #ff202022;
+}.hero-animate {
+    animation: titleReveal 1.2s cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+@keyframes titleReveal {
+    from {
+        opacity: 0;
+        transform: translateY(80px);
+        filter: blur(12px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+        filter: blur(0);
+    }
+}/* INTERAÇÃO DOS BOTÕES */
+
+.hero-btn,
+.header-btn,
+.contact a {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.hero-btn:hover,
+.header-btn:hover,
+.contact a:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 30px #ff202055;
+}/* FAIXA ANIMADA SD STUDIO */
+
+.marquee {
+    overflow: hidden;
+    white-space: nowrap;
+    background: #e50914;
+    color: #fff;
+    padding: 18px 0;
+    margin: 70px 0;
+    transform: rotate(-2deg) scale(1.02);
+}
+
+.marquee-track {
+    display: inline-block;
+    font-size: 22px;
+    font-weight: 900;
+    letter-spacing: 4px;
+    animation: marqueeMove 18s linear infinite;
+}
+
+@keyframes marqueeMove {
+    from {
+        transform: translateX(0);
+    }
+    to {
+        transform: translateX(-50%);
+    }
+}.service-card {
+    position: relative;
+    overflow: hidden;
+}
+
+.service-card::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 100%;
+    height: 3px;
+    background: #ff2020;
+    transition: left 0.5s ease;
+}
+
+.service-card:hover::before {
+    left: 0;
+}
+
+.service-card:hover h3 {
+    color: #ff2020;
+    transition: color 0.3s ease;
+}/* SOBRE A SD STUDIO */
+
+.about {
+    padding: 130px 8%;
+    background: #f5f5f5;
+    color: #080808;
+    position: relative;
+    overflow: hidden;
+}
+
+.about-top,
+.about-bottom {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid #0003;
+    padding-bottom: 20px;
+}
+
+.about-top .tag {
+    color: #e50914;
+}
+
+.about-content {
+    padding: 100px 0;
+}
+
+.about-content h2 {
+    font-size: clamp(42px, 7vw, 100px);
+    line-height: 0.95;
+    letter-spacing: -5px;
+    font-weight: 900;
+}
+
+.about-content h2 span {
+    color: #e50914;
+}
+
+.about-text {
+    max-width: 480px;
+    margin: 50px 0 0 auto;
+    font-size: 18px;
+    line-height: 1.8;
+    color: #444;
+}
+
+.about-bottom {
+    border-top: 1px solid #0003;
+    border-bottom: none;
+    padding-top: 25px;
+    font-size: 12px;
+    font-weight: 900;
+    letter-spacing: 2px;
+}
+
+@media (max-width: 768px) {
+    .about {
+        padding: 90px 6%;
+    }
+
+    .about-content {
+        padding: 65px 0;
+    }
+
+    .about-content h2 {
+        letter-spacing: -2px;
+    }
+
+    .about-text {
+        margin-top: 35px;
+        font-size: 16px;
+    }
+
+    .about-bottom {
+        gap: 15px;
+        flex-wrap: wrap;
+    }
+}/* PORTFÓLIO SD STUDIO */
+
+.portfolio {
+    padding: 130px 8%;
+    background: #0b0b0b;
+}
+
+.portfolio-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: end;
+    gap: 40px;
+    margin-bottom: 65px;
+}
+
+.portfolio-header h2 {
+    font-size: clamp(42px, 7vw, 85px);
+    line-height: 0.95;
+    margin-top: 25px;
+    letter-spacing: -4px;
+}
+
+.portfolio-header h2 span {
+    color: #e50914;
+}
+
+.portfolio-description {
+    max-width: 340px;
+    color: #999;
+    line-height: 1.7;
+}
+
+.portfolio-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 22px;
+}
+
+.portfolio-item {
+    min-height: 330px;
+    padding: 30px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    position: relative;
+    overflow: hidden;
+    transition: transform 0.4s ease, filter 0.4s ease;
+}
+
+.portfolio-item:hover {
+    transform: translateY(-8px);
+    filter: brightness(1.2);
+}
+
+.portfolio-item > span,
+.portfolio-item p {
+    font-size: 11px;
+    letter-spacing: 2px;
+    font-weight: bold;
+}
+
+.portfolio-item h3 {
+    font-size: clamp(55px, 9vw, 110px);
+    letter-spacing: -7px;
+    font-weight: 900;
+}
+
+.portfolio-item h3 span {
+    color: #e50914;
+    font-size: 25px;
+    vertical-align: top;
+}
+
+.portfolio-one {
+    background: linear-gradient(135deg, #272727, #090909);
+    border: 1px solid #ffffff20;
+}
+
+.portfolio-two {
+    background: linear-gradient(135deg, #a80000, #240000);
+    border: 1px solid #ff303050;
+}
+
+.portfolio-three {
+    grid-column: span 2;
+    min-height: 270px;
+    background: linear-gradient(110deg, #e8e8e8, #aaa);
+    color: #080808;
+}
+
+@media (max-width: 768px) {
+    .portfolio {
+        padding: 90px 6%;
+    }
+
+    .portfolio-header {
+        flex-direction: column;
+        align-items: start;
+    }
+
+    .portfolio-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .portfolio-three {
+        grid-column: span 1;
+    }
+
+    .portfolio-item {
+        min-height: 260px;
+    }
+}/* PROCESSO CRIATIVO */
+
+.process {
+    padding: 130px 8%;
+    background: #f2f2f2;
+    color: #080808;
+}
+
+.process h2 {
+    font-size: clamp(45px, 7vw, 90px);
+    line-height: 0.95;
+    letter-spacing: -5px;
+    margin: 35px 0;
+}
+
+.process h2 span {
+    color: #e50914;
+}
+
+.process-intro {
+    max-width: 470px;
+    color: #666;
+    line-height: 1.8;
+    margin-bottom: 75px;
+}
+
+.process-list {
+    border-top: 1px solid #0003;
+}
+
+.process-step {
+    display: grid;
+    grid-template-columns: 70px 1fr 40px;
+    align-items: center;
+    gap: 25px;
+    padding: 30px 10px;
+    border-bottom: 1px solid #0003;
+    transition: padding 0.3s ease, background 0.3s ease;
+}
+
+.process-step:hover {
+    padding-left: 25px;
+    background: #e7e7e7;
+}
+
+.process-step > span:first-child {
+    color: #e50914;
+    font-weight: 900;
+    font-size: 18px;
+}
+
+.process-step h3 {
+    font-size: 22px;
+    margin-bottom: 9px;
+}
+
+.process-step p {
+    color: #666;
+    line-height: 1.6;
+}
+
+.process-arrow {
+    font-size: 25px;
+    color: #e50914;
+}
+
+@media (max-width: 600px) {
+    .process {
+        padding: 90px 6%;
+    }
+
+    .process-step {
+        grid-template-columns: 35px 1fr 20px;
+        gap: 12px;
+    }
+
+    .process-step h3 {
+        font-size: 17px;
+    }
+
+    .process-step p {
+        font-size: 13px;
+    }
+}/* FAQ — SD STUDIO */
+
+.faq {
+    padding: 120px 8%;
+    background: #111;
+    color: #fff;
+}
+
+.faq-heading {
+    margin-bottom: 65px;
+}
+
+.faq-heading h2 {
+    font-size: clamp(45px, 7vw, 85px);
+    line-height: .95;
+    letter-spacing: -4px;
+    margin-top: 30px;
+}
+
+.faq-heading h2 span {
+    color: #e50914;
+}
+
+.faq-list {
+    max-width: 900px;
+    margin-left: auto;
+    border-top: 1px solid #ffffff30;
+}
+
+.faq-list details {
+    border-bottom: 1px solid #ffffff30;
+    padding: 27px 5px;
+}
+
+.faq-list summary {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    cursor: pointer;
+    list-style: none;
+    font-size: 18px;
+    font-weight: 700;
+}
+
+.faq-list summary::-webkit-details-marker {
+    display: none;
+}
+
+.faq-list summary span {
+    color: #e50914;
+    font-size: 27px;
+    transition: transform .3s ease;
+}
+
+.faq-list details[open] summary span {
+    transform: rotate(45deg);
+}
+
+.faq-list details p {
+    color: #aaa;
+    line-height: 1.8;
+    max-width: 650px;
+    margin-top: 20px;
+}
+
+@media (max-width: 600px) {
+    .faq {
+        padding: 85px 6%;
+    }
+
+    .faq-list summary {
+        font-size: 15px;
+    }
+}/* CTA FINAL — SD STUDIO */
+
+.final-cta {
+    padding: 110px 8%;
+    background: #e50914;
+    color: white;
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+}
+
+.final-cta > p {
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 3px;
+    margin-bottom: 35px;
+}
+
+.final-cta h2 {
+    font-size: clamp(45px, 8vw, 105px);
+    line-height: .9;
+    letter-spacing: -5px;
+    margin-bottom: 45px;
+}
+
+.final-cta h2 span {
+    color: #111;
+}
+
+.final-cta a {
+    display: inline-block;
+    padding: 19px 32px;
+    border: 1px solid white;
+    color: white;
+    text-decoration: none;
+    font-weight: 800;
+    letter-spacing: 1px;
+    transition: .3s ease;
+}
+
+.final-cta a:hover {
+    background: white;
+    color: #e50914;
+    transform: translateY(-5px);
+}
+
+@media (max-width: 600px) {
+    .final-cta {
+        padding: 85px 6%;
+    }
+
+    .final-cta h2 {
+        letter-spacing: -2px;
+    }
+}/* SD STUDIO — DIFERENCIAIS REWORK */
+
+.differentials {
+    position: relative;
+    padding: 150px 8%;
+    background: #f1f1f1;
+    color: #090909;
+    overflow: hidden;
+}
+
+.differentials-heading {
+    position: relative;
+    margin-bottom: 100px;
+}
+
+.differentials-heading::after {
+    content: "04";
+    position: absolute;
+    right: 0;
+    top: -90px;
+    font-size: clamp(180px, 30vw, 390px);
+    font-weight: 900;
+    color: #e50914;
+    opacity: .08;
+    line-height: 1;
+    pointer-events: none;
+}
+
+.differentials-heading .tag {
+    color: #e50914;
+}
+
+.differentials-heading h2 {
+    position: relative;
+    z-index: 1;
+    font-size: clamp(65px, 10vw, 135px);
+    line-height: .82;
+    letter-spacing: -8px;
+    font-weight: 900;
+}
+
+.differentials-heading h2 span {
+    color: #e50914;
+}
+
+.differentials-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    border-top: 1px solid #1114;
+}
+
+.differential {
+    padding: 40px 30px 40px 0;
+    border-bottom: 1px solid #1114;
+    position: relative;
+    transition: padding .35s ease;
+}
+
+.differential:nth-child(odd) {
+    border-right: 1px solid #1114;
+}
+
+.differential:nth-child(even) {
+    padding-left: 35px;
+}
+
+.differential:hover {
+    padding-left: 18px;
+}
+
+.differential span {
+    color: #e50914;
+    font-size: 12px;
+    font-weight: 900;
+    letter-spacing: 2px;
+}
+
+.differential h3 {
+    font-size: clamp(19px, 2.5vw, 28px);
+    margin: 35px 0 15px;
+    font-weight: 900;
+    letter-spacing: -1px;
+}
+
+.differential p {
+    max-width: 380px;
+    color: #666;
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+@media (max-width: 700px) {
+    .differentials {
+        padding: 90px 6%;
+    }
+
+    .differentials-heading {
+        margin-bottom: 65px;
+    }
+
+    .differentials-heading h2 {
+        letter-spacing: -4px;
+    }
+
+    .differentials-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .differential:nth-child(odd) {
+        border-right: none;
+    }
+
+    .differential:nth-child(even) {
+        padding-left: 0;
+    }
+}
+/* =========================================
+   SD STUDIO — ART DIRECTION 01
+   EDITORIAL / CREATIVE / BOLD
+========================================= */
+
+@import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Syne:wght@400;500;600;700;800&display=swap');
+
+:root {
+    --red: #ff3038;
+    --black: #090909;
+    --white: #f2f0eb;
+    --muted: #92908d;
+    --line: rgba(255,255,255,.15);
+}
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 90px;
+}
+
+body {
+    font-family: 'Space Grotesk', sans-serif;
+    background: var(--black);
+    color: var(--white);
+    overflow-x: hidden;
+}
+
+::selection {
+    background: var(--red);
+    color: white;
+}
+
+h1, h2, h3, header h2, footer h2 {
+    font-family: 'Syne', sans-serif;
+}
+
+.tag {
+    display: inline-flex;
+    align-items: center;
+    gap: 12px;
+    font-weight: 700;
+    text-transform: uppercase;
+}
+
+.tag::before {
+    content: "";
+    width: 25px;
+    height: 2px;
+    background: currentColor;
+}
+
+/* HEADER */
+
+header {
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    height: 82px;
+    background: rgba(9,9,9,.86);
+    backdrop-filter: blur(18px);
+    border-bottom: 1px solid var(--line);
+}
+
+nav a {
+    position: relative;
+    font-weight: 600;
+    font-size: 12px;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+}
+
+nav a::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: -8px;
+    width: 0;
+    height: 2px;
+    background: var(--red);
+    transition: width .3s ease;
+}
+
+nav a:hover::after {
+    width: 100%;
+}
+
+/* HERO */
+
+.hero {
+    min-height: 88vh;
+    padding-top: 130px;
+    padding-bottom: 120px;
+    background:
+        linear-gradient(rgba(255,255,255,.025) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(255,255,255,.025) 1px, transparent 1px),
+        radial-gradient(ellipse at 80% 45%, #4b1014 0%, transparent 38%),
+        var(--black);
+    background-size: 65px 65px, 65px 65px, auto, auto;
+}
+
+.hero h1 {
+    max-width: 1100px;
+    font-size: clamp(75px, 13vw, 175px);
+    line-height: .79;
+    letter-spacing: -10px;
+    text-transform: uppercase;
+}
+
+.hero h1 span {
+    display: inline-block;
+    color: var(--red);
+    text-shadow: 0 0 55px #ff30382c;
+}
+
+.description {
+    border-left: 2px solid var(--red);
+    padding-left: 20px;
+    margin-left: 8px;
+}
+
+.hero-number {
+    border-top: 1px solid var(--line);
+    padding-top: 12px;
+}
+
+/* BOTÕES */
+
+.hero-btn,
+.header-btn,
+.contact a,
+.final-cta a {
+    position: relative;
+    overflow: hidden;
+    transition: .35s ease;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+}
+
+.hero-btn:hover,
+.header-btn:hover,
+.contact a:hover,
+.final-cta a:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 35px #ff30383b;
+}
+
+/* SERVIÇOS */
+
+.services {
+    background: #101010;
+    position: relative;
+}
+
+.services h2 {
+    max-width: 850px;
+    text-transform: uppercase;
+}
+
+.service-grid {
+    gap: 0;
+    border-top: 1px solid var(--line);
+    border-left: 1px solid var(--line);
+}
+
+.service-card {
+    min-height: 290px;
+    border: 0;
+    border-right: 1px solid var(--line);
+    border-bottom: 1px solid var(--line);
+    background: transparent;
+    padding: 38px 30px;
+}
+
+.service-card:nth-child(2) {
+    background: #171717;
+}
+
+.service-card:nth-child(3) {
+    background: #202020;
+}
+
+.service-card span {
+    font-family: 'Syne', sans-serif;
+    font-size: 14px;
+}
+
+.service-card h3 {
+    font-family: 'Syne', sans-serif;
+    font-size: 23px;
+    text-transform: uppercase;
+}
+
+.service-card p {
+    max-width: 300px;
+}
+
+/* SOBRE */
+
+.about {
+    background: var(--white);
+}
+
+.about-content h2 {
+    font-size: clamp(48px, 8vw, 115px);
+    text-transform: uppercase;
+}
+
+.about-text {
+    border-top: 2px solid var(--red);
+    padding-top: 20px;
+}
+
+/* PORTFÓLIO */
+
+.portfolio {
+    background: #0b0b0b;
+}
+
+.portfolio-header h2 {
+    font-family: 'Syne', sans-serif;
+    text-transform: uppercase;
+}
+
+.portfolio-item {
+    min-height: 390px;
+    outline: 1px solid transparent;
+}
+
+.portfolio-item::after {
+    content: "SD / STUDIO";
+    position: absolute;
+    right: 25px;
+    top: 50%;
+    transform: translateY(-50%) rotate(-90deg);
+    font-size: 10px;
+    letter-spacing: 4px;
+    opacity: .4;
+}
+
+.portfolio-one {
+    background:
+        radial-gradient(circle at 80% 20%, #555 0%, transparent 35%),
+        linear-gradient(135deg, #222, #080808);
+}
+
+.portfolio-two {
+    background:
+        radial-gradient(circle at 80% 20%, #ff3038 0%, transparent 35%),
+        #240708;
+}
+
+.portfolio-three {
+    background:
+        linear-gradient(120deg, #eee, #aaa);
+}
+
+/* PROCESSO */
+
+.process {
+    background: #e9e7e1;
+}
+
+.process h2 {
+    text-transform: uppercase;
+}
+
+.process-step {
+    min-height: 125px;
+}
+
+.process-step h3 {
+    font-family: 'Syne', sans-serif;
+    text-transform: uppercase;
+    font-size: 25px;
+}
+
+/* DIFERENCIAIS */
+
+.differentials {
+    background: #e9e7e1;
+}
+
+.differential {
+    min-height: 220px;
+    transition: background .3s ease, padding .3s ease;
+}
+
+.differential:hover {
+    background: #dedbd3;
+}
+
+/* FAQ */
+
+.faq {
+    background:
+        radial-gradient(ellipse at 0% 100%, #2a090b 0%, transparent 45%),
+        #101010;
+}
+
+.faq-list details {
+    transition: background .3s ease;
+}
+
+.faq-list details[open] {
+    background: #ffffff08;
+    padding-left: 20px;
+}
+
+/* CTA */
+
+.final-cta {
+    background:
+        linear-gradient(120deg, #ff3038, #b9000b);
+}
+
+.final-cta h2 {
+    font-family: 'Syne', sans-serif;
+    text-transform: uppercase;
+    font-size: clamp(55px, 10vw, 135px);
+}
+
+/* RODAPÉ */
+
+footer {
+    background: #050505;
+}
+
+footer h2 {
+    font-family: 'Syne', sans-serif;
+}
+
+/* MOVIMENTO */
+
+@media (prefers-reduced-motion: no-preference) {
+    .service-card,
+    .portfolio-item,
+    .process-step,
+    .differential {
+        transition:
+            transform .4s cubic-bezier(.2,.8,.2,1),
+            background .4s ease,
+            border-color .4s ease;
+    }
+
+    .portfolio-item:hover {
+        transform: translateY(-10px) scale(1.01);
+    }
+}
+
+/* RESPONSIVIDADE */
+
+@media (max-width: 768px) {
+    .hero h1 {
+        font-size: clamp(65px, 15vw, 105px);
+        letter-spacing: -5px;
+    }
+
+    .service-card {
+        min-height: 230px;
+    }
+
+    .portfolio-item {
+        min-height: 280px;
+    }
+
+    .portfolio-item::after {
+        display: none;
+    }
+
+    .process-step {
+        min-height: 110px;
+    }
+}
+
+@media (max-width: 480px) {
+    .hero h1 {
+        font-size: 18vw;
+        letter-spacing: -4px;
+    }
+
+    .tag {
+        font-size: 10px;
+        letter-spacing: 2px;
+    }
+
+    .final-cta h2 {
+        letter-spacing: -3px;
+    }
+}/* ===== LOGO SD STUDIO ===== */
+
+.brand img {
+    width: 175px;
+    height: 85px;
+    object-fit: contain;
+    display: block;
+    animation: sdLogoEntrada 1s ease-out both;
+    transition: transform .35s ease, filter .35s ease;
+}
+
+.brand:hover img {
+    transform: scale(1.08);
+    filter: drop-shadow(0 0 12px rgba(255, 48, 56, .65));
+}
+
+@keyframes sdLogoEntrada {
+    from {
+        opacity: 0;
+        transform: translateY(12px) scale(.9);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+    }
+}
+
+@media (max-width: 768px) {
+    .brand img {
+        width: 140px;
+        height: 70px;
+    }
+}/* SD STUDIO - LOGO PRINCIPAL */
+
+header .brand {
+    display: flex;
+    align-items: center;
+    flex-shrink: 0;
+    overflow: visible;
+}
+
+header .brand img {
+    width: 230px;
+    height: 100px;
+    object-fit: contain;
+    display: block;
+    background: transparent;
+    animation: logoReveal 1.3s cubic-bezier(.16, 1, .3, 1) both;
+}
+
+@keyframes logoReveal {
+    0% {
+        opacity: 0;
+        transform: translateX(-90px) scale(.75);
+        filter: blur(8px);
+    }
+
+    70% {
+        opacity: 1;
+        transform: translateX(8px) scale(1.04);
+        filter: blur(0);
+    }
+
+    100% {
+        opacity: 1;
+        transform: translateX(0) scale(1);
+        filter: none;
+    }
+}
+
+@media (max-width: 768px) {
+    header .brand img {
+        width: 155px;
+        height: 75px;
+    }
+}
